@@ -21,7 +21,7 @@ Arcanic is split into modular packages, allowing you to pull in only what you ne
 | **`Arcanic.Result`** | A functional approach to error handling. Replace exceptions with a robust **Result pattern** to handle success, failure, and validation states explicitly. |
 | **`Arcanic.FluentValidation`** | Strongly-typed **validation rules** written as fluent C#, with nullable-aware APIs, DI registration and test helpers. Same API as FluentValidation, so migrating is mostly a `using` change. |
 | **`Arcanic.Repository`** | *Coming Soon* - Generic repository abstractions and implementations to streamline data access while keeping your domain pure. |
-| **`Arcanic.MinimalApi`** | *Coming Soon* - Extensions and wrappers to organize **Minimal APIs** into structured, testable endpoints without losing the performance benefits. |
+| **`Arcanic.Endpoints`** | *Coming Soon* - The **REPR pattern** (Request, Endpoint, Response) for **Minimal APIs**: one testable class per endpoint, with groups, binding, validation and `Result` support, without losing the performance benefits. |
 
 <!-- ### 🛠️ Project Templates
 

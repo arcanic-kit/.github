@@ -1,27 +1,34 @@
-# Arcanic
+# Arcanic Kit
 
-### Modern Architecture Toolkit for .NET
+### Building blocks for Clean Architecture in .NET
 **Build cleaner, scalable, and maintainable applications with ease.**
 
-## 🔮 About Arcanic
+📖 **Documentation, guides and a live playground: [arcanic.io](https://arcanic.io)**
 
-**Arcanic** is a comprehensive ecosystem of developer tools designed to simplify the implementation of **Clean Architecture**, **Domain-Driven Design (DDD)**, and modern patterns in .NET applications.
+## 🔮 About Arcanic Kit
 
-We believe that robust architecture shouldn't require boilerplate overload. Our goal is to provide lightweight, modular libraries that encapsulate complex patterns—like Mediator, Result, and Repository—into fluent, easy-to-use interfaces. Whether you are building a microservice or a modular monolith, Arcanic provides the building blocks to do it right.
+**Arcanic Kit** is a set of small, focused, open-source libraries for the application and API layers of .NET applications that follow **Clean Architecture**, **Domain-Driven Design (DDD)** and **CQRS**.
 
-## 🚀 The Ecosystem
+We believe that robust architecture shouldn't require boilerplate overload. Each library solves one problem, has a small public API, and can be adopted on its own, but they fit together: a command handler returns a `Result`, a validator checks the request, and an endpoint turns the result into the right HTTP response. Whether you are building a microservice or a modular monolith, Arcanic Kit provides the building blocks to do it right.
 
-Arcanic is split into modular packages, allowing you to pull in only what you need.
+## 🚀 The Libraries
 
-### Core Libraries
+The current versions target **.NET 10** and **.NET 11**. Install only what you need.
 
-| Package | Description |
+| Library | Description |
 | :--- | :--- |
-| **`Arcanic.Mediator`** | A lightweight, zero-dependency implementation of the **Mediator pattern**. Decouple your in-process messaging with distinct Command and Query handling. |
-| **`Arcanic.Result`** | A functional approach to error handling. Replace exceptions with a robust **Result pattern** to handle success, failure, and validation states explicitly. |
-| **`Arcanic.FluentValidation`** | Strongly-typed **validation rules** written as fluent C#, with nullable-aware APIs, DI registration and test helpers. Same API as FluentValidation, so migrating is mostly a `using` change. |
+| **[`Arcanic.Mediator`](https://github.com/arcanic-kit/Mediator)** | A fast, modular **mediator** for commands, queries and events, with pipeline behaviors, pre/post handlers and OpenTelemetry tracing. |
+| **[`Arcanic.Result`](https://github.com/arcanic-kit/Result)** | A functional approach to error handling. Replace exceptions with a robust **Result pattern** to handle success, failure, and validation states explicitly. |
+| **[`Arcanic.FluentValidation`](https://github.com/arcanic-kit/FluentValidation)** | Strongly-typed **validation rules** written as fluent C#, with nullable-aware APIs, DI registration and test helpers. Same API as FluentValidation, so migrating is mostly a `using` change. |
+| **[`Arcanic.Endpoints`](https://github.com/arcanic-kit/Endpoints)** | The **REPR pattern** (Request, Endpoint, Response) for **Minimal APIs**: one class per endpoint, with groups, binding, validation, `Result` responses, OpenTelemetry and OpenAPI built in. |
 | **`Arcanic.Repository`** | *Coming Soon* - Generic repository abstractions and implementations to streamline data access while keeping your domain pure. |
-| **`Arcanic.Endpoints`** | *Coming Soon* - The **REPR pattern** (Request, Endpoint, Response) for **Minimal APIs**: one testable class per endpoint, with groups, binding, validation and `Result` support, without losing the performance benefits. |
+
+```bash
+dotnet add package Arcanic.Mediator.Command
+dotnet add package Arcanic.Result
+dotnet add package Arcanic.FluentValidation
+dotnet add package Arcanic.Endpoints
+```
 
 <!-- ### 🛠️ Project Templates
 
@@ -44,20 +51,21 @@ dotnet new arcanic-clean -n MyNewProject -->
 
 ## 🎯 Philosophy
 
-- Developer Experience First: APIs should be intuitive and discoverable.
-- Zero Bloat: Minimal external dependencies.
-- Standard Compliant: Built specifically for the modern .NET ecosystem.
-- Testable: Every component is designed with unit testing in mind.
+- **Developer Experience First:** APIs should be intuitive and discoverable.
+- **Zero Bloat:** Minimal external dependencies, and interface-only `*.Abstractions` packages for your inner layers.
+- **Standard Compliant:** Built on the modern .NET ecosystem: dependency injection, Minimal APIs, OpenTelemetry.
+- **Testable:** Every component is designed with unit testing in mind.
 
 ## 🤝 Contributing
 
-We welcome contributions! Whether it's fixing a bug, adding a new feature to the Result pattern, or improving the templates, please check out our Contribution Guidelines before getting started.
+We welcome contributions! Questions and ideas go to [GitHub Discussions](https://github.com/arcanic-kit/mediator/discussions); bug reports and feature requests go to the issues of each library's repository.
 
 1. Fork the repository.
-2. Create your feature branch (git checkout -b feature/AmazingFeature).
-3. Commit your changes (git commit -m 'Add some AmazingFeature').
-4. Push to the branch (git push origin feature/AmazingFeature).
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`).
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
+4. Push to the branch (`git push origin feature/AmazingFeature`).
 5. Open a Pull Request.
 
 ## 📄 License
-Arcanic is open-source software licensed under the MIT License.
+
+Arcanic Kit is open-source software licensed under the MIT License.

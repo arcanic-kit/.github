@@ -366,12 +366,3 @@ FodyWeavers.xsd
 
 # Docker Volumes
 mssql
-
-# Settings
-src/SMAVI.Web/appsettings.Local.json
-src/SMAVI.Web/appsettings.Development.json
-src/SMAVI.Web/appsettings.Production.json
-src/SMAVI.Web/.config
-.azure
-
-aspire/SMAVI.Aspire/appsettings.Local.json

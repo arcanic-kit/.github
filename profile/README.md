@@ -7,9 +7,9 @@
 
 ## 🔮 About Arcanic Kit
 
-**Arcanic Kit** is a set of small, focused, open-source libraries for the application and API layers of .NET applications that follow **Clean Architecture**, **Domain-Driven Design (DDD)** and **CQRS**.
+**Arcanic Kit** is a set of small, focused, open-source libraries for the application, API and persistence layers of .NET applications that follow **Clean Architecture**, **Domain-Driven Design (DDD)** and **CQRS**.
 
-We believe that robust architecture shouldn't require boilerplate overload. Each library solves one problem, has a small public API, and can be adopted on its own, but they fit together: a command handler returns a `Result`, a validator checks the request, and an endpoint turns the result into the right HTTP response. Whether you are building a microservice or a modular monolith, Arcanic Kit provides the building blocks to do it right.
+We believe that robust architecture shouldn't require boilerplate overload. Each library solves one problem, has a small public API, and can be adopted on its own, but they fit together: an endpoint receives the request, a validator checks it, a command handler loads and saves the aggregate through a repository and returns a `Result`, and the endpoint turns that result into the right HTTP response. Whether you are building a microservice or a modular monolith, Arcanic Kit provides the building blocks to do it right.
 
 ## 🚀 The Libraries
 

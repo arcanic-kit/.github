@@ -21,13 +21,14 @@ The current versions target **.NET 10** and **.NET 11**. Install only what you n
 | **[`Arcanic.Result`](https://github.com/arcanic-kit/Result)** | A functional approach to error handling. Replace exceptions with a robust **Result pattern** to handle success, failure, and validation states explicitly. |
 | **[`Arcanic.FluentValidation`](https://github.com/arcanic-kit/FluentValidation)** | Strongly-typed **validation rules** written as fluent C#, with nullable-aware APIs, DI registration and test helpers. Same API as FluentValidation, so migrating is mostly a `using` change. |
 | **[`Arcanic.Endpoints`](https://github.com/arcanic-kit/Endpoints)** | The **REPR pattern** (Request, Endpoint, Response) for **Minimal APIs**: one class per endpoint, with groups, binding, validation, `Result` responses, OpenTelemetry and OpenAPI built in. |
-| **`Arcanic.Repository`** | *Coming Soon* - Generic repository abstractions and implementations to streamline data access while keeping your domain pure. |
+| **[`Arcanic.Repository`](https://github.com/arcanic-kit/Repository)** | The **repository and unit of work** patterns for aggregate roots, on **Entity Framework Core**, **Dapper**, or both, with a dependency-free domain layer and OpenTelemetry tracing. |
 
 ```bash
 dotnet add package Arcanic.Mediator.Command
 dotnet add package Arcanic.Result
 dotnet add package Arcanic.FluentValidation
 dotnet add package Arcanic.Endpoints
+dotnet add package Arcanic.Repository.EntityFrameworkCore
 ```
 
 <!-- ### 🛠️ Project Templates

@@ -3,7 +3,7 @@
 ### Building blocks for Clean Architecture in .NET
 **Build cleaner, scalable, and maintainable applications with ease.**
 
-📖 **Documentation, guides and templates: [arcanic.io](https://arcanic.io)**
+📖 **Documentation, guides and templates: [arcanic-kit.com](https://arcanic-kit.com)**
 
 ## 🔮 About Arcanic Kit
 
@@ -41,7 +41,7 @@ Don't start from scratch. **[Templates](https://github.com/arcanic-kit/Templates
 | 🍰 **[Vertical Slice](https://github.com/arcanic-kit/Templates/tree/main/templates/vertical-slice)** | Feature: each use case is one file, from its endpoint to its data access | A small or medium API where features change independently |
 | 🧱 **[Modular Monolith](https://github.com/arcanic-kit/Templates/tree/main/templates/modular-monolith)** | Business module, then feature: modules talk only through contracts | A larger system, several teams, or modules that may become services |
 
-Every template runs with nothing but the .NET SDK (SQLite, no Docker), shows its traces in the Aspire dashboard, and ships with unit tests and an `AGENTS.md` for AI coding agents. Compare their pros and cons on [arcanic.io](https://arcanic.io/docs/templates).
+Every template runs with nothing but the .NET SDK (SQLite, no Docker), shows its traces in the Aspire dashboard, and ships with unit tests and an `AGENTS.md` for AI coding agents. Compare their pros and cons on [arcanic-kit.com](https://arcanic-kit.com/docs/templates).
 
 ```bash
 git clone https://github.com/arcanic-kit/Templates.git

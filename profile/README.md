@@ -3,7 +3,7 @@
 ### Building blocks for Clean Architecture in .NET
 **Build cleaner, scalable, and maintainable applications with ease.**
 
-📖 **Documentation, guides and a live playground: [arcanic.io](https://arcanic.io)**
+📖 **Documentation, guides and templates: [arcanic.io](https://arcanic.io)**
 
 ## 🔮 About Arcanic Kit
 
@@ -31,24 +31,23 @@ dotnet add package Arcanic.Endpoints
 dotnet add package Arcanic.Repository.EntityFrameworkCore
 ```
 
-<!-- ### 🛠️ Project Templates
+## 🛠️ Templates
 
-Don't start from scratch. We provide `dotnet new` templates pre-configured with Arcanic best practices.
+Don't start from scratch. **[Templates](https://github.com/arcanic-kit/Templates)** holds complete, runnable .NET 11 solutions built with every library of the kit: the same online shop API in three architectures, so you can compare them file by file, then copy a folder to start your project.
 
-- **`Arcanic.CleanArch.Template`**: A full Clean Architecture solution structure (Domain, Application, Infrastructure, API).
-- **`Arcanic.ModularMonolith.Template`**: A setup designed for modular systems with clear boundary separation.
+| Template | Organized by | Best for |
+| :--- | :--- | :--- |
+| 🏛️ **[Clean Architecture](https://github.com/arcanic-kit/Templates/tree/main/templates/clean-architecture)** | Technical layer: Domain, Application, Infrastructure, WebApi | Rich business rules that must stay independent of the database and the web framework |
+| 🍰 **[Vertical Slice](https://github.com/arcanic-kit/Templates/tree/main/templates/vertical-slice)** | Feature: each use case is one file, from its endpoint to its data access | A small or medium API where features change independently |
+| 🧱 **[Modular Monolith](https://github.com/arcanic-kit/Templates/tree/main/templates/modular-monolith)** | Business module, then feature: modules talk only through contracts | A larger system, several teams, or modules that may become services |
 
----
-
-## ⚡ Quick Start
-
-Install the templates to spin up a new project instantly:
+Every template runs with nothing but the .NET SDK (SQLite, no Docker), shows its traces in the Aspire dashboard, and ships with unit tests and an `AGENTS.md` for AI coding agents. Compare their pros and cons on [arcanic.io](https://arcanic.io/docs/templates).
 
 ```bash
-dotnet new install Arcanic.Templates
-mkdir MyNewProject
-cd MyNewProject
-dotnet new arcanic-clean -n MyNewProject -->
+git clone https://github.com/arcanic-kit/Templates.git
+cd Templates/templates/vertical-slice
+dotnet run --project aspire/VerticalSlice.AppHost
+```
 
 ## 🎯 Philosophy
 

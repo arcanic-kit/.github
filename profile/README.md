@@ -51,7 +51,7 @@ dotnet run --project aspire/VerticalSlice.AppHost
 
 ## 🤖 Claude Code plugins
 
-Build with Arcanic Kit in **[Claude Code](https://code.claude.com)**. The [plugins](https://github.com/arcanic-kit/claude-plugins) teach Claude how the kit is meant to be used: ask for a feature and it writes the endpoint, validator, command or query, `Result`, repository and unit of work in your project's own architecture, then builds and runs the tests.
+Build with Arcanic Kit in **[Claude Code](https://code.claude.com)**. The [plugins](https://github.com/arcanic-kit/arcanic-claude-plugins) teach Claude how the kit is meant to be used: ask for a feature and it writes the endpoint, validator, command or query, `Result`, repository and unit of work in your project's own architecture, then builds and runs the tests.
 
 | Plugin | What it adds |
 | :--- | :--- |
@@ -63,7 +63,7 @@ Build with Arcanic Kit in **[Claude Code](https://code.claude.com)**. The [plugi
 | 🗄️ **`arcanic-repository`** | Repositories and the unit of work on Entity Framework Core or Dapper |
 
 ```
-/plugin marketplace add arcanic-kit/claude-plugins
+/plugin marketplace add arcanic-kit/arcanic-claude-plugins
 /plugin install arcanic@arcanic-kit
 ```
 

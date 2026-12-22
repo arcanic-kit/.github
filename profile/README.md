@@ -13,15 +13,15 @@ We believe that robust architecture shouldn't require boilerplate overload. Each
 
 ## 🚀 The Libraries
 
-The current versions target **.NET 10** and **.NET 11**. Install only what you need.
+The current versions target **.NET 10** and **.NET 11**. Install only what you need. What changed in each release is in the [release notes](https://arcanic-kit.com/docs/versioning/).
 
-| Library | Description |
-| :--- | :--- |
-| **[`Arcanic.Mediator`](https://github.com/arcanic-kit/Mediator)** | A fast, modular **mediator** for commands, queries and events, with pipeline behaviors, pre/post handlers and OpenTelemetry tracing. |
-| **[`Arcanic.Result`](https://github.com/arcanic-kit/Result)** | A functional approach to error handling. Replace exceptions with a robust **Result pattern** to handle success, failure, and validation states explicitly. |
-| **[`Arcanic.FluentValidation`](https://github.com/arcanic-kit/FluentValidation)** | Strongly-typed **validation rules** written as fluent C#, with nullable-aware APIs, DI registration and test helpers. Same API as FluentValidation, so migrating is mostly a `using` change. |
-| **[`Arcanic.Endpoints`](https://github.com/arcanic-kit/Endpoints)** | The **REPR pattern** (Request, Endpoint, Response) for **Minimal APIs**: one class per endpoint, with groups, binding, validation, `Result` responses, OpenTelemetry and OpenAPI built in. |
-| **[`Arcanic.Repository`](https://github.com/arcanic-kit/Repository)** | The **repository and unit of work** patterns for aggregate roots, on **Entity Framework Core**, **Dapper**, or both, with a dependency-free domain layer and OpenTelemetry tracing. |
+| Library | Latest | Description |
+| :--- | :--- | :--- |
+| **[`Arcanic.Mediator`](https://github.com/arcanic-kit/Mediator)** | [![Arcanic.Mediator on NuGet](https://img.shields.io/nuget/v/Arcanic.Mediator?label=&color=512BD4)](https://www.nuget.org/packages/Arcanic.Mediator) | A fast, modular **mediator** for commands, queries and events, with pipeline behaviors, pre/post handlers and OpenTelemetry tracing. |
+| **[`Arcanic.Result`](https://github.com/arcanic-kit/Result)** | [![Arcanic.Result on NuGet](https://img.shields.io/nuget/v/Arcanic.Result?label=&color=512BD4)](https://www.nuget.org/packages/Arcanic.Result) | A functional approach to error handling. Replace exceptions with a robust **Result pattern** to handle success, failure, and validation states explicitly. |
+| **[`Arcanic.FluentValidation`](https://github.com/arcanic-kit/FluentValidation)** | [![Arcanic.FluentValidation on NuGet](https://img.shields.io/nuget/v/Arcanic.FluentValidation?label=&color=512BD4)](https://www.nuget.org/packages/Arcanic.FluentValidation) | Strongly-typed **validation rules** written as fluent C#, with nullable-aware APIs, DI registration and test helpers. Same API as FluentValidation, so migrating is mostly a `using` change. |
+| **[`Arcanic.Endpoints`](https://github.com/arcanic-kit/Endpoints)** | [![Arcanic.Endpoints on NuGet](https://img.shields.io/nuget/v/Arcanic.Endpoints?label=&color=512BD4)](https://www.nuget.org/packages/Arcanic.Endpoints) | The **REPR pattern** (Request, Endpoint, Response) for **Minimal APIs**: one class per endpoint, with groups, binding, validation, `Result` responses, OpenTelemetry and OpenAPI built in. |
+| **[`Arcanic.Repository`](https://github.com/arcanic-kit/Repository)** | [![Arcanic.Repository on NuGet](https://img.shields.io/nuget/v/Arcanic.Repository?label=&color=512BD4)](https://www.nuget.org/packages/Arcanic.Repository) | The **repository and unit of work** patterns for aggregate roots, on **Entity Framework Core**, **Dapper**, or both, with a dependency-free domain layer and OpenTelemetry tracing. |
 
 ```bash
 dotnet add package Arcanic.Mediator.Command
@@ -51,14 +51,23 @@ dotnet run --project aspire/VerticalSlice.AppHost
 
 ## 🤖 Claude Code plugins
 
-Build with Arcanic Kit in **[Claude Code](https://code.claude.com)**. The [`arcanic` plugin](https://github.com/arcanic-kit/claude-plugins) adds features the kit's way (endpoint, validator, command or query, `Result`, repository and unit of work) in your project's architecture. It can also start a project from a template, and migrate a codebase from MediatR or FluentValidation.
+Build with Arcanic Kit in **[Claude Code](https://code.claude.com)**. The [plugins](https://github.com/arcanic-kit/claude-plugins) teach Claude how the kit is meant to be used: ask for a feature and it writes the endpoint, validator, command or query, `Result`, repository and unit of work in your project's own architecture, then builds and runs the tests.
+
+| Plugin | What it adds |
+| :--- | :--- |
+| ✨ **`arcanic`** | Add a use case (`/arcanic:add-feature`), start a Web API from a template (`/arcanic:new-project`), and review changes against the kit's conventions with the `arcanic-reviewer` agent. Installs the five plugins below |
+| 🧭 **`arcanic-mediator`** | Commands, queries, events and pipeline behaviors, and a step-by-step migration from MediatR |
+| ✅ **`arcanic-result`** | `Result` and typed errors instead of exceptions for expected failures |
+| 🛡️ **`arcanic-fluentvalidation`** | Validators and their tests, and a migration from FluentValidation |
+| 🔌 **`arcanic-endpoints`** | REPR endpoints, groups, binding and responses on Minimal APIs |
+| 🗄️ **`arcanic-repository`** | Repositories and the unit of work on Entity Framework Core or Dapper |
 
 ```
 /plugin marketplace add arcanic-kit/claude-plugins
 /plugin install arcanic@arcanic-kit
 ```
 
-`arcanic` installs one plugin per library with it (`arcanic-mediator`, `arcanic-result`, `arcanic-fluentvalidation`, `arcanic-endpoints`, `arcanic-repository`), and each can be installed alone. Every template offers them when you open it in Claude Code. More on [arcanic-kit.com](https://arcanic-kit.com/docs/claude-code).
+Using one library? Install its plugin alone, such as `arcanic-result@arcanic-kit`. Every template offers the plugins as soon as you open it in Claude Code, and a project's own `AGENTS.md` or `CLAUDE.md` wins over their defaults. More on [arcanic-kit.com](https://arcanic-kit.com/docs/claude-code/).
 
 ## 🎯 Philosophy
 

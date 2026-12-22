@@ -49,6 +49,17 @@ cd Templates/templates/vertical-slice
 dotnet run --project aspire/VerticalSlice.AppHost
 ```
 
+## 🤖 Claude Code plugin
+
+Build with Arcanic Kit in **[Claude Code](https://code.claude.com)**. The [`arcanic` plugin](https://github.com/arcanic-kit/claude-plugins) adds features the kit's way (endpoint, validator, command or query, `Result`, repository and unit of work) in your project's architecture. It can also start a project from a template, and migrate a codebase from MediatR or FluentValidation.
+
+```
+/plugin marketplace add arcanic-kit/claude-plugins
+/plugin install arcanic@arcanic-kit
+```
+
+Every template offers the plugin when you open it in Claude Code. More on [arcanic-kit.com](https://arcanic-kit.com/docs/claude-code).
+
 ## 🎯 Philosophy
 
 - **Developer Experience First:** APIs should be intuitive and discoverable.

@@ -58,7 +58,7 @@ Build with Arcanic Kit in **[Claude Code](https://code.claude.com)**. The [`arca
 /plugin install arcanic@arcanic-kit
 ```
 
-Every template offers the plugin when you open it in Claude Code. More on [arcanic-kit.com](https://arcanic-kit.com/docs/claude-code).
+`arcanic` installs one plugin per library with it (`arcanic-mediator`, `arcanic-result`, `arcanic-fluentvalidation`, `arcanic-endpoints`, `arcanic-repository`), and each can be installed alone. Every template offers them when you open it in Claude Code. More on [arcanic-kit.com](https://arcanic-kit.com/docs/claude-code).
 
 ## 🎯 Philosophy
 
